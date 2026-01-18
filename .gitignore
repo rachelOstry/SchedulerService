@@ -1,0 +1,46 @@
+# .gitignore for .NET / Visual Studio projects
+
+# Build folders
+bin/
+obj/
+
+# VS and editor folders
+.vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+Data/*.db
+
+# EF Core migrations lock / packages
+project.lock.json
+packages/
+
+# Publish output
+publish/
+
+# Secrets and local settings
+appsettings.*.json
+.env
+local.settings.json
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# NuGet
+*.nupkg
+
+# Optional: ignore generated files
+Generated/
+
+# Keep this file in the repository; it excludes build, local data and secrets

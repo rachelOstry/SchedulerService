@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="ScheduledJobService.Tests/ScheduledJobService.Tests.csproj" Id="7ce7f469-be7b-41b3-823b-05369a5f74da" />
+  <Project Path="ScheduledJobService/ScheduledJobService.csproj" />
+</Solution>
